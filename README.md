@@ -101,7 +101,7 @@ This project demonstrates proficiency in:
 ---
 
 ## 🔗 Live Demo
-(Link to be added upon deployment)
+https://smart-contact-inbox.vercel.app/
 
 ---
 
