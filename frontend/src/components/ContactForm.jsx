@@ -1,7 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/contacts";
+const API_URL = "https://smart-contact-inbox.onrender.com/api/contacts";
 
 export default function ContactForm({ refresh }) {
   const [form, setForm] = useState({
